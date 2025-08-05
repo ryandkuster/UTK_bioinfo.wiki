@@ -16,7 +16,7 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |DSE 511: Computational Methods and Data Science|CRN 52979|[Course link](https://web.eecs.utk.edu/~semrich/dse511/)|
 |EEB 486: Bioinformatics Software Internship||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=354232)|
 |FWF 610: Data Modeling and Visualization Using R|CRN 58354||
-|LFSC 517: Genomics and Bioinformatics||[UTK link](https://bannerssb.utk.edu/kbanpr/bwckctlg.p_disp_course_detail?cat_term_in=201820&subj_code_in=LFSC&crse_numb_in=517)|
+|LFSC 517: Genomics and Bioinformatics|CRN 51963|[UTK link](https://bannerssb.utk.edu/kbanpr/bwckctlg.p_disp_course_detail?cat_term_in=201820&subj_code_in=LFSC&crse_numb_in=517)|
 |MICR 480: Genomics and Bioinformatics||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=351269)|
 |MICR 540: Genomics and Bioinformatics||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=4&coid=47112)|
 
