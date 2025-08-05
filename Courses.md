@@ -32,3 +32,8 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 ---
 
 # Past courses
+
+## 2025 Summer
+|Name|ID|Link|
+|:-|:-|:-|
+|EPP 575: Introduction to RNASeq|CRN 87151|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
