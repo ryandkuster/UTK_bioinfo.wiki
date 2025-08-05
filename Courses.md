@@ -10,9 +10,9 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |Name|ID|Link|
 |:-|:-|:-|
 |BAES 202: Fundamentals in Python in Agricultural and Environmental Sciences||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366280)|
-|BAES 460: Metagenomics and Microbiome Analyses in Agriculture and Environmental Sciences|||||
-|BCMB 412: Molecular Biology and Genomics||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=20&coid=109513)|
-|BINF 201: Introduction to Bioinformatics||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366259)|
+|BAES 460: Metagenomics and Microbiome Analyses in Agriculture and Environmental Sciences|CRN 59239||||
+|BCMB 412: Molecular Biology and Genomics|CRN 40838-40841|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=20&coid=109513)|
+|BINF 201: Introduction to Bioinformatics|CRN 59163|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366259)|
 |DSE 511: Computational Methods and Data Science|CRN 52979|[Course link](https://web.eecs.utk.edu/~semrich/dse511/)|
 |EEB 486: Bioinformatics Software Internship||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=354232)|
 |FWF 610: Data Modeling and Visualization Using R|CRN 58354||
