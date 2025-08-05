@@ -17,6 +17,7 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |EEB 486: Bioinformatics Software Internship|CRN 58936|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=354232)|
 |EPP 531: Metagen-Micro Analysis|CRN 51951|[UTK link]|
 |EPP 531: Molecular Plant-Microbe Interactions|CRN 48685|[UTK Link]|
+|EPP 604: Advanced Topics in Plant Pathology|CRN 47097|[UTK Link]|
 |FWF 610: Data Modeling and Visualization Using R|CRN 58354||
 |LFSC 517: Genomics and Bioinformatics|CRN 51963|[UTK link](https://bannerssb.utk.edu/kbanpr/bwckctlg.p_disp_course_detail?cat_term_in=201820&subj_code_in=LFSC&crse_numb_in=517)|
 |MICR 480: Genomics and Bioinformatics|CRN 46005|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=351269)|
