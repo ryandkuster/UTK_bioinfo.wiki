@@ -4,6 +4,11 @@ This is an ongoing list of UTK courses relating to bioinformatics, genomics, and
 
 If you would like to add a course to the list, feel free to edit this wiki or contact rkuster@utk.edu with the relevant course information (name, course id, year, semester, link to relevant information).
 
+## 2025 Fall
+|Name|ID|Link|
+|:-|:-|:-|
+|DSE 511: Computational Methods and Data Science|CRN 52979|[Course link](https://web.eecs.utk.edu/~semrich/dse511/)|
+
 ## 2025 Summer
 |Name|ID|Link|
 |:-|:-|:-|
