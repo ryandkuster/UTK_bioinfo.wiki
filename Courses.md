@@ -13,7 +13,7 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |BAES 460: Metagenomics and Microbiome Analyses in Agriculture and Environmental Sciences|CRN 59239||Aaron Onufrak||
 |BCMB 412: Molecular Biology and Genomics|CRN 40838-40841||Mariano Labrador-San Jose|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=20&coid=109513)|
 |BINF 201: Introduction to Bioinformatics|CRN 59163|||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366259)|
-|DSE 511: Computational Methods and Data Science|CRN 52979|||[Course link](https://web.eecs.utk.edu/~semrich/dse511/)|
+|DSE 511: Computational Methods and Data Science|CRN 52979||Scott Emrich|[Course link](https://web.eecs.utk.edu/~semrich/dse511/)|
 |EEB 486: Bioinformatics Software Internship|CRN 58936|||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=354232)|
 |EPP 531: Metagen-Micro Analysis|CRN 51951||Aaron Onufrak|[UTK link]|
 |EPP 531: Molecular Plant-Microbe Interactions|CRN 48685|1-3|Gayan Kariyawasam|[UTK Link]|
