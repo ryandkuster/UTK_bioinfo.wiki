@@ -22,8 +22,8 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |EPP 633: Statistical Genetics and Genomics Lab|CRN 58914|1|Bode Olukolu||
 |FWF 610: Data Modeling and Visualization Using R|CRN 58354||||
 |LFSC 517: Genomics and Bioinformatics|CRN 51963||Zachary Burcham|[UTK link](https://bannerssb.utk.edu/kbanpr/bwckctlg.p_disp_course_detail?cat_term_in=201820&subj_code_in=LFSC&crse_numb_in=517)|
-|MICR 480: Genomics and Bioinformatics|CRN 46005|||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=351269)|
-|MICR 540: Genomics and Bioinformatics|CRN 46006|||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=4&coid=47112)|
+|MICR 480: Genomics and Bioinformatics|CRN 46005|3|Zachary Burcham|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=351269)|
+|MICR 540: Genomics and Bioinformatics|CRN 46006|3|Zachary Burcham|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=4&coid=47112)|
 
 ## 2026 Spring
 
