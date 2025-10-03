@@ -15,9 +15,9 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |BINF 201: Introduction to Bioinformatics|CRN 59163|||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366259)|
 |DSE 511: Computational Methods and Data Science|CRN 52979||Scott Emrich|[Course link](https://web.eecs.utk.edu/~semrich/dse511/)|
 |EEB 486: Bioinformatics Software Internship|CRN 58936|||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=354232)|
-|EPP 531: Metagen-Micro Analysis|CRN 51951||Aaron Onufrak|[UTK link]|
-|EPP 531: Molecular Plant-Microbe Interactions|CRN 48685|1-3|Gayan Kariyawasam|[UTK Link]|
-|EPP 604: Advanced Topics in Plant Pathology|CRN 47097|1|Meg Staton|[UTK Link]|
+|EPP 531: Metagen-Micro Analysis|CRN 51951||Aaron Onufrak||
+|EPP 531: Molecular Plant-Microbe Interactions|CRN 48685|1-3|Gayan Kariyawasam||
+|EPP 604: Advanced Topics in Plant Pathology|CRN 47097|1|Meg Staton||
 |EPP 633: Statistical Genetics and Genomics|CRN 58914|3|Bode Olukolu||
 |EPP 633: Statistical Genetics and Genomics Lab|CRN 58914|1|Bode Olukolu||
 |FWF 610: Data Modeling and Visualization Using R|CRN 58354||||
