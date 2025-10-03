@@ -7,7 +7,7 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 
 
 ## 2025 Fall
-|Name|ID|Instructor|Credits|Link|
+|Name|ID|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
 |BAES 202: Fundamentals in Python in Agricultural and Environmental Sciences||||[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366280)|
 |BAES 460: Metagenomics and Microbiome Analyses in Agriculture and Environmental Sciences|CRN 59239||Aaron Onufrak||
