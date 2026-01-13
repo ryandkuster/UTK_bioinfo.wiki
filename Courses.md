@@ -9,8 +9,8 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 ## 2026 Spring
 |Name|ID|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
-|  |  |  |  |  |
-|  |  |  |  |  |
+|EPP 531: Tick Tock Genomes|  |1|Gautam Shirsekar|  |
+|EPP 604: Programming for Bio Analysis|  |3|Aaron Onufrak|  |
 |  |  |  |  |  |
 
 ## 2026 Summer
