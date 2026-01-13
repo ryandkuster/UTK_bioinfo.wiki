@@ -36,10 +36,11 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 ## 2026 Fall
 |Name|CRN|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
-|BAES 202 - Fundamentals in Python in Agricultural and Environmental Sciences|  |3|Aaron Onufrak|  |
+|BAES 202 - Fundamentals in Python in Agricultural and Environmental Sciences|  |3*|Aaron Onufrak|  |
 |EPP 622: Bioinformatics Applications||3|Meg Staton||
 |  |  |  |  |  |
 
+\* Counts towards VolCore QR
 
 ---
 
