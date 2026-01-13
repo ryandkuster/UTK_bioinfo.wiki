@@ -7,37 +7,37 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 
 
 ## 2026 Spring
-|Name|CRN|Credits|Instructor|Link|
-|:-|:-|:-|:-|:-|
-|ANSC 490 - Appl Gen & Bioinfo for An Path| 33824 |3|Xiang Li|  |
-|BCMB 512 - Advanced Molecular Biology| 23155 |3|Albrecht Von Arnim/Amit Joshi/Mariano Labrador-San Jose|  |
-|DSE 512 - Introduction to Data Science and Computing II| 31104 |3|Scott Emrich|  |
-|EEB 406 - Models in Biology| 37372 |3|Xinyue Zhao|  |
-|EEB 411 - Biostatistics | 31071 |3|James Fordyce|  |
-|EEB 486 - Bioinformatics Software Internship| 39262 |1-2|Michael Gilchrist|  |
-|EPP 445 - Plant Immunity: System and Evolution|40123|3|Gautam Shirsekar|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366341)|
-|EPP 531 - Tick Tock Genomes|38313|1|Gautam Shirsekar|  |
-|EPP 604 - Programming for Bio Analysis|38329|3|Aaron Onufrak|  |
-|LFSC 595 - Special Topics in Genome Science and Technology|40389|1|Presley Dowker|  |
-|LFSC 696 - Jour Club: Synthetic Bio & MS|24335|1|Robert Hettich|  |
-|MICR 575 - Reproducible Data Analysis|40499|3|David Talmy|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=35&coid=192333)|
-|MICR 479 - Advanced Techniques in Nucleic Acid Sequencing|31747|1-3|Veronica Brown/Alison Buchan|  |
-|MICR 679 - Advanced Techniques in Nucleic Acid Sequencing|31748|1-3|Veronica Brown/Alison Buchan|  |
+|Name|Description|CRN|Credits|Instructor|Link|
+|:-|:-|:-|:-|:-|:-|
+|ANSC 490 | Appl Gen & Bioinfo for An Path| 33824 |3|Xiang Li|  |
+|BCMB 512 | Advanced Molecular Biology| 23155 |3|Albrecht Von Arnim/Amit Joshi/Mariano Labrador-San Jose|  |
+|DSE 512 | Introduction to Data Science and Computing II| 31104 |3|Scott Emrich|  |
+|EEB 406 | Models in Biology| 37372 |3|Xinyue Zhao|  |
+|EEB 411 | Biostatistics | 31071 |3|James Fordyce|  |
+|EEB 486 | Bioinformatics Software Internship| 39262 |1-2|Michael Gilchrist|  |
+|EPP 445 | Plant Immunity: System and Evolution|40123|3|Gautam Shirsekar|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366341)|
+|EPP 531 | Tick Tock Genomes|38313|1|Gautam Shirsekar|  |
+|EPP 604 | Programming for Bio Analysis|38329|3|Aaron Onufrak|  |
+|LFSC 595 | Special Topics in Genome Science and Technology|40389|1|Presley Dowker|  |
+|LFSC 696 | Jour Club: Synthetic Bio & MS|24335|1|Robert Hettich|  |
+|MICR 575 | Reproducible Data Analysis|40499|3|David Talmy|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=35&coid=192333)|
+|MICR 479 | Advanced Techniques in Nucleic Acid Sequencing|31747|1-3|Veronica Brown/Alison Buchan|  |
+|MICR 679 | Advanced Techniques in Nucleic Acid Sequencing|31748|1-3|Veronica Brown/Alison Buchan|  |
 |  |  |  |  |  |
 
 
 ## 2026 Summer
-|Name|CRN|Credits|Instructor|Link|
-|:-|:-|:-|:-|:-|
-|EPP 575: Introduction to RNASeq|CRN 87151|1|Ryan Kuster|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
+|Name|Description|CRN|Credits|Instructor|Link|
+|:-|:-|:-|:-|:-|:-|
+|EPP 575 | Introduction to RNASeq|CRN 87151|1|Ryan Kuster|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
 |  |  |  |  |  |
 
 
 ## 2026 Fall
-|Name|CRN|Credits|Instructor|Link|
-|:-|:-|:-|:-|:-|
-|BAES 202 - Fundamentals in Python in Agricultural and Environmental Sciences|  |3*|Aaron Onufrak|  |
-|EPP 622: Bioinformatics Applications||3|Meg Staton||
+|Name|Description|CRN|Credits|Instructor|Link|
+|:-|:-|:-|:-|:-|:-|
+|BAES 202 | Fundamentals in Python in Agricultural and Environmental Sciences|  |3*|Aaron Onufrak|  |
+|EPP 622 | Bioinformatics Applications||3|Meg Staton||
 |  |  |  |  |  |
 
 \* Counts towards VolCore QR
