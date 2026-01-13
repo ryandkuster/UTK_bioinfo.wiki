@@ -9,16 +9,21 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 ## 2026 Spring
 |Name|ID|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 
 ## 2026 Summer
 |Name|ID|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
 |EPP 575: Introduction to RNASeq|CRN 87151|1|Ryan Kuster|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
+|  |  |  |  |  |
 
 ## 2026 Fall
 |Name|ID|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
-|EPP 622: Bioinformatics Applications|||||
+|EPP 622: Bioinformatics Applications||||
+|  |  |  |  |  |
 
 
 ---
@@ -48,3 +53,13 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |Name|ID|Link|
 |:-|:-|:-|
 |EPP 575: Introduction to RNASeq|CRN 87151|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
+
+---
+
+## In-catalog
+
+|Name|ID|Credits|Instructor|Link|
+|:-|:-|:-|:-|:-|
+|ANSC 519 - Techniques in Molecular Biology|  |3|  |  |
+|BCMB 422 - Computational Biology and Bioinformatics|  |3|  |  |
+|CBE 672 - Computational Bioinformatics|  |3|  |  |
