@@ -7,7 +7,7 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 
 
 ## 2026 Spring
-|Name|ID|Credits|Instructor|Link|
+|Name|CRN|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
 |EPP 445 - Plant Immunity: System and Evolution|40123|3|Gautam Shirsekar|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366341)|
 |EPP 531 - Tick Tock Genomes|38313|1|Gautam Shirsekar|  |
@@ -24,15 +24,15 @@ If you would like to add a course to the list, feel free to edit this wiki or co
  
 
 ## 2026 Summer
-|Name|ID|Credits|Instructor|Link|
+|Name|CRN|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
 |EPP 575: Introduction to RNASeq|CRN 87151|1|Ryan Kuster|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
 |  |  |  |  |  |
 
 ## 2026 Fall
-|Name|ID|Credits|Instructor|Link|
+|Name|CRN|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
-|EPP 622: Bioinformatics Applications||||
+|EPP 622: Bioinformatics Applications||3|Meg Staton||
 |  |  |  |  |  |
 
 
