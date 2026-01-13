@@ -9,8 +9,12 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 ## 2026 Spring
 |Name|ID|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
-|EPP 531: Tick Tock Genomes|  |1|Gautam Shirsekar|  |
-|EPP 604: Programming for Bio Analysis|  |3|Aaron Onufrak|  |
+|EPP 531 - Tick Tock Genomes|  |1|Gautam Shirsekar|  |
+|EPP 604 - Programming for Bio Analysis|  |3|Aaron Onufrak|  |
+|MICR 575 - Reproducible Data Analysis|40499|3|David Talmy|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=35&coid=192333)|
+|MICR 479 - Advanced Techniques in Nucleic Acid Sequencing|  |1-3|Veronica Brown/Alison Buchan|  |
+|MICR 679 - Advanced Techniques in Nucleic Acid Sequencing|  |1-3|Veronica Brown/Alison Buchan|  |
+|  |  |  |  |  |
 |  |  |  |  |  |
 
 ## 2026 Summer
