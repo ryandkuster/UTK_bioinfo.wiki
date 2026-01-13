@@ -24,16 +24,14 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |MICR 479 - Advanced Techniques in Nucleic Acid Sequencing|31747|1-3|Veronica Brown/Alison Buchan|  |
 |MICR 679 - Advanced Techniques in Nucleic Acid Sequencing|31748|1-3|Veronica Brown/Alison Buchan|  |
 |  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
- 
+
 
 ## 2026 Summer
 |Name|CRN|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
 |EPP 575: Introduction to RNASeq|CRN 87151|1|Ryan Kuster|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
 |  |  |  |  |  |
+
 
 ## 2026 Fall
 |Name|CRN|Credits|Instructor|Link|
