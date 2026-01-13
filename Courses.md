@@ -6,6 +6,25 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 
 
 
+## 2026 Spring
+|Name|ID|Credits|Instructor|Link|
+|:-|:-|:-|:-|:-|
+
+## 2026 Summer
+|Name|ID|Credits|Instructor|Link|
+|:-|:-|:-|:-|:-|
+|EPP 575: Introduction to RNASeq|CRN 87151|1|Ryan Kuster|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
+
+## 2026 Fall
+|Name|ID|Credits|Instructor|Link|
+|:-|:-|:-|:-|:-|
+|EPP 622: Bioinformatics Applications|||||
+
+
+---
+
+# Past courses
+
 ## 2025 Fall
 |Name|ID|Credits|Instructor|Link|
 |:-|:-|:-|:-|:-|
@@ -24,19 +43,6 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |LFSC 517: Genomics and Bioinformatics|CRN 51963|3|Zachary Burcham|[UTK link](https://bannerssb.utk.edu/kbanpr/bwckctlg.p_disp_course_detail?cat_term_in=201820&subj_code_in=LFSC&crse_numb_in=517)|
 |MICR 480: Genomics and Bioinformatics|CRN 46005|3|Zachary Burcham|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=351269)|
 |MICR 540: Genomics and Bioinformatics|CRN 46006|3|Zachary Burcham|[UTK link](https://catalog.utk.edu/preview_course_nopop.php?catoid=4&coid=47112)|
-
-## 2026 Spring
-
-
-## 2026 Fall
-
-|Name|ID|Link|
-|:-|:-|:-|
-|EPP 622: Bioinformatics Applications|||
-
----
-
-# Past courses
 
 ## 2025 Summer
 |Name|ID|Link|
