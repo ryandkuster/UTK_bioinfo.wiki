@@ -9,27 +9,27 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 ## 2026 Spring Graduate
 |Course |Title|CRN|Credits|Instructor|
 |:---------|:------------------------------------|:---------:|:-:|:-|
-|BCMB 512 | Advanced Molecular Biology| 23155 |3|Albrecht Von Arnim, Amit Joshi, Mariano Labrador-San Jose|
-|DSE 512 | Introduction to Data Science and Computing II| 31104 |3|Scott Emrich|
-|EPP 531 | Tick Tock Genomes|38313|1|Gautam Shirsekar|
-|EPP 604 | Programming for Bio Analysis|38329|3|Aaron Onufrak|
-|LFSC 595 | Special Topics in Genome Science and Technology|40389|1|Presley Dowker|
-|LFSC 696 | Jour Club: Synthetic Bio & MS|24335|1|Robert Hettich|
-|MICR 575 | [Reproducible Data Analysis](https://catalog.utk.edu/preview_course_nopop.php?catoid=35&coid=192333)|40499|3|David Talmy|
-|MICR 679 | Advanced Techniques in Nucleic Acid Sequencing|31748|1-3|Veronica Brown, Alison Buchan|
+|BCMB 512 | Advanced Molecular Biology| 23155 |3|Von Arnim, Joshi, Labrador-San Jose|
+|DSE 512 | Introduction to Data Science and Computing II| 31104 |3|Emrich|
+|EPP 531 | Tick Tock Genomes|38313|1|Shirsekar|
+|EPP 604 | Programming for Bio Analysis|38329|3|Onufrak|
+|LFSC 595 | Special Topics in Genome Science and Technology|40389|1|Dowker|
+|LFSC 696 | Jour Club: Synthetic Bio & MS|24335|1|Hettich|
+|MICR 575 | [Reproducible Data Analysis](https://catalog.utk.edu/preview_course_nopop.php?catoid=35&coid=192333)|40499|3|Talmy|
+|MICR 679 | Advanced Techniques in Nucleic Acid Sequencing|31748|1-3|Brown, Buchan|
 |  |  |  |  |
 
 
 ## 2026 Spring Undergraduate
 |Course|Title|CRN|Credits|Instructor|
 |:---------|:------------------------------------|:---------:|:-:|:-|
-|ANSC 490 | Appl Gen & Bioinfo for An Path| 33824 |3|Xiang Li|
-|COSC 111 | Computational Thinking and the Art of Programming| 36210 |3|David Reid|
-|EEB 406 | Models in Biology| 37372 |3|Xinyue Zhao|
-|EEB 411 | Biostatistics | 31071 |3|James Fordyce|
-|EEB 486 | Bioinformatics Software Internship| 39262 |1-2|Michael Gilchrist|
-|EPP 445 | [Plant Immunity: System and Evolution](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366341)|40123|3|Gautam Shirsekar|
-|MICR 479 | Advanced Techniques in Nucleic Acid Sequencing|31747|1-3|Veronica Brown, Alison Buchan|
+|ANSC 490 | Appl Gen & Bioinfo for An Path| 33824 |3|Li|
+|COSC 111 | Computational Thinking and the Art of Programming| 36210 |3|Reid|
+|EEB 406 | Models in Biology| 37372 |3|Zhao|
+|EEB 411 | Biostatistics | 31071 |3|Fordyce|
+|EEB 486 | Bioinformatics Software Internship| 39262 |1-2|Gilchrist|
+|EPP 445 | [Plant Immunity: System and Evolution](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366341)|40123|3|Shirsekar|
+|MICR 479 | Advanced Techniques in Nucleic Acid Sequencing|31747|1-3|Brown, Buchan|
 |  |  |  |  |
 
 
