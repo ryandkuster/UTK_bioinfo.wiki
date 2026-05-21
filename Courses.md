@@ -4,7 +4,28 @@ This is an ongoing list of UTK courses relating to bioinformatics, genomics, and
 
 If you would like to add a course to the list, feel free to edit this wiki or contact rkuster@utk.edu with the relevant course information (name, course id, year, semester, link to relevant information).
 
+## 2026 Summer
+|Course|Title|CRN|Credits|Instructor|Link|
+|:-|:-|:-|:-|:-|:-|
+|EPP 575 | Introduction to RNASeq|CRN 87151|1|Ryan Kuster|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
+| COSC 650 | Advanced Topics in Artificial Intelligence and Machine Learning | 87241 | 3   | Hector Josue Sant |
+| EPP 531  | Agentic AI: Reprod Res/Genom                                    | 82902 | 2   | Gautam Shirsekar  |
+| COSC 593 | Containerized Scientific Apps                                   | 81720 | 3   | Michela Taufer    |
+|  |  |  |  |  |
 
+
+## 2026 Fall
+|Course|Title|CRN|Credits|Instructor|Link|
+|:-|:-|:-|:-|:-|:-|
+|BAES 202 | Fundamentals in Python in Agricultural and Environmental Sciences|  |3*|Aaron Onufrak|  |
+|EPP 622 | Bioinformatics Applications||3|Meg Staton||
+|  |  |  |  |  |
+
+\* Counts towards VolCore QR
+
+---
+
+# Past courses
 
 ## 2026 Spring Graduate
 |Course |Title|CRN|Credits|Instructor|
@@ -31,27 +52,6 @@ If you would like to add a course to the list, feel free to edit this wiki or co
 |EPP 445 | [Plant Immunity: System and Evolution](https://catalog.utk.edu/preview_course_nopop.php?catoid=54&coid=366341)|40123|3|Shirsekar|
 |MICR 479 | Advanced Techniques in Nucleic Acid Sequencing|31747|1-3|Brown, Buchan|
 |  |  |  |  |
-
-
-## 2026 Summer
-|Course|Title|CRN|Credits|Instructor|Link|
-|:-|:-|:-|:-|:-|:-|
-|EPP 575 | Introduction to RNASeq|CRN 87151|1|Ryan Kuster|[GitHub course info](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main)|
-|  |  |  |  |  |
-
-
-## 2026 Fall
-|Course|Title|CRN|Credits|Instructor|Link|
-|:-|:-|:-|:-|:-|:-|
-|BAES 202 | Fundamentals in Python in Agricultural and Environmental Sciences|  |3*|Aaron Onufrak|  |
-|EPP 622 | Bioinformatics Applications||3|Meg Staton||
-|  |  |  |  |  |
-
-\* Counts towards VolCore QR
-
----
-
-# Past courses
 
 ## 2025 Fall
 |Name|ID|Credits|Instructor|Link|
